@@ -1,0 +1,113 @@
+Act as a senior full stack startup engineer and build a production-ready web application called "FoundersBond".
+
+Purpose:
+This is a platform where startup founders, innovators, and entrepreneurs can connect, create communities, share ideas safely, and collaborate.
+
+Core Problem to Solve:
+Many founders share ideas but fear idea theft. This platform must provide secure communities, privacy controls, and trusted collaboration.
+
+Tech Stack:
+Frontend:
+- React.js
+- Tailwind CSS
+
+Backend:
+- Node.js
+- Express.js
+
+Database:
+- MongoDB
+
+Authentication:
+- JWT based login/signup
+
+Main Features:
+
+1. User Authentication
+- Signup
+- Login
+- Logout
+- Profile creation
+- Profile photo
+- Skills
+- Startup idea (optional private/public toggle)
+
+2. Community System
+- Create community
+- Join community
+- Community admin
+- Private and public communities
+- Invite only communities
+
+3. Posts System
+- Post ideas
+- Text, image support
+- Like, comment
+- Edit and delete own post
+- Privacy options:
+   - Public
+   - Community only
+   - Private
+
+4. Idea Protection Feature (IMPORTANT)
+- Timestamp every post
+- Show "Original Creator"
+- Prevent editing creator name
+- Show proof of ownership badge
+
+5. Chat System
+- Real time chat using Socket.io
+- Community chat
+- Private chat
+
+6. Founder Matching
+- Match founders based on skills
+- Show recommended collaborators
+
+7. Dashboard
+- Show user communities
+- Show posts feed
+- Show notifications
+
+8. Notifications
+- New message
+- New like
+- New comment
+- Community invite
+
+9. Security
+- JWT authentication
+- Protect routes
+- Encrypt passwords
+
+10. Modern UI
+- Clean startup style
+- Responsive design
+
+Folder Structure:
+frontend/
+backend/
+
+Backend Structure:
+models/
+routes/
+controllers/
+middleware/
+
+Frontend Structure:
+components/
+pages/
+context/
+
+Also include:
+
+- Full working code
+- Database schema
+- API routes
+- Frontend pages
+
+Make it runnable instantly on Replit.
+
+Add comments explaining code.
+
+Also include instructions to run.
